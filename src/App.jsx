@@ -16,12 +16,12 @@ const App = () => {
     setEmail("");
   };
 
-  // 🔁 Sync with localStorage
+   
   useEffect(() => {
     localStorage.setItem("users", JSON.stringify(allUsers));
   }, [allUsers]);
 
-  // 🗑 DELETE FUNCTION
+ 
   const deleteHandler = (index) => {
     const updatedUsers = allUsers.filter((_, idx) => idx !== index);
     setAllUsers(updatedUsers);
